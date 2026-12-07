@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minuto — Cocina con el tiempo que tienes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Minuto</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="recetas.html">Recetas</a></li>
+          <li><a href="tecnicas.html">Técnicas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero container hero-entrance">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1>Cocina con el tiempo que tienes</h1>
+          <p class="lead">Mira el reloj, elige cuántos minutos tienes y cocina algo que de verdad te alcance.</p>
+          <a href="recetas.html" class="btn">Ver recetas</a>
+        </div>
+        <div class="hero-numbers" aria-hidden="true">
+          <span>10</span>
+          <span>20</span>
+          <span>40</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="time-bands" aria-labelledby="heading-tiempo">
+      <div class="container section-header">
+        <h2 id="heading-tiempo">¿Cuánto tiempo tienes hoy?</h2>
+      </div>
+
+      <a href="recetas.html#diez" class="band band-10">
+        <div class="container band-inner">
+          <div class="band-number">10</div>
+          <div class="band-info">
+            <span class="band-title">10 minutos</span>
+            <p class="band-desc">Llegas con hambre y sin ganas de lavar mucho.</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="recetas.html#veinte" class="band band-20">
+        <div class="container band-inner">
+          <div class="band-number">20</div>
+          <div class="band-info">
+            <span class="band-title">20 minutos</span>
+            <p class="band-desc">Tienes un rato y una sartén libre.</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="recetas.html#cuarenta" class="band band-40">
+        <div class="container band-inner">
+          <div class="band-number">40</div>
+          <div class="band-info">
+            <span class="band-title">40 minutos</span>
+            <p class="band-desc">Puedes dejar algo al fuego mientras haces otra cosa.</p>
+          </div>
+        </div>
+      </a>
+    </section>
+
+    <section class="prep-section container" aria-labelledby="heading-orden">
+      <div class="prep-grid">
+        <div class="prep-copy">
+          <h2 id="heading-orden">Ordenar antes de cocinar ahorra más que apurarse</h2>
+          <p>Saca y corta todo antes de prender la cocina. Así el tiempo de la receta es real.</p>
+          <a href="tecnicas.html#orden" class="text-link">Aprender a organizarte</a>
+        </div>
+        <ol class="big-steps">
+          <li><span class="step-num">1</span> Saca</li>
+          <li><span class="step-num">2</span> Corta</li>
+          <li><span class="step-num">3</span> Cocina</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Minuto. Guía de cocina para poco tiempo.</p>
+      <p>Proyecto académico de Interacción Humano-Computadora.</p>
+    </div>
+  </footer>
+</body>
+</html>
