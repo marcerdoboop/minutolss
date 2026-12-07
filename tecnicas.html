@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Técnicas básicas — Minuto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Minuto</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="recetas.html">Recetas</a></li>
+          <li><a href="tecnicas.html" aria-current="page">Técnicas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="page-intro container">
+      <h1>Cocinar es organizarse</h1>
+      <p class="lead">Tres hábitos bastan para empezar.</p>
+    </section>
+
+    <div class="container habits-wrapper">
+      <section id="orden" class="habit-row">
+        <span class="habit-index" aria-hidden="true">01</span>
+        <div class="habit-body">
+          <h2>Prepara todo antes de encender</h2>
+          <p>Lava, corta y mide los ingredientes antes de prender la cocina. Así cocinar será solo juntar.</p>
+        </div>
+      </section>
+
+      <section id="fuego" class="habit-row">
+        <span class="habit-index" aria-hidden="true">02</span>
+        <div class="habit-body">
+          <h2>Escucha la sartén</h2>
+          <p>Si al echar los ingredientes no suena nada, el aceite todavía está frío. Un chisporroteo suave indica que está listo; si sale humo, te pasaste.</p>
+        </div>
+      </section>
+
+      <section id="sal" class="habit-row">
+        <span class="habit-index" aria-hidden="true">03</span>
+        <div class="habit-body">
+          <h2>Prueba antes de servir</h2>
+          <p>Agrega la sal de a pocos y prueba. Siempre puedes añadir más, pero quitarla es casi imposible.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="alerts-section" aria-labelledby="heading-alertas">
+      <div class="container alerts-grid">
+        <div class="alerts-header">
+          <h2 id="heading-alertas">Señales de alerta</h2>
+        </div>
+        <div class="alerts-list">
+          <details class="alert-item">
+            <summary>Se pega a la sartén</summary>
+            <p>La sartén estaba fría o le faltó aceite. Caliéntala antes de agregar la comida.</p>
+          </details>
+
+          <details class="alert-item">
+            <summary>Queda aguado</summary>
+            <p>Pusiste demasiado a la vez y se cocina en su propio jugo. Cocina en tandas.</p>
+          </details>
+
+          <details class="alert-item">
+            <summary>Quemado por fuera y crudo por dentro</summary>
+            <p>El fuego está muy alto. Bájalo y tapa unos minutos.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-end container">
+      <a href="recetas.html" class="btn">Encontrar mi receta</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Minuto. Guía de cocina para poco tiempo.</p>
+      <p>Proyecto académico de Interacción Humano-Computadora.</p>
+    </div>
+  </footer>
+</body>
+</html>
